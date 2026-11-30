@@ -5,4 +5,5 @@
     <color name="dark_green">#042008</color>
     <color name="light_green">#88DC65</color>
     <color name="gold">#FFD700</color>
+    <color name="grey">#263238</color>
 </resources>
