@@ -1,3 +1,9 @@
 <resources>
-    <string name="app_name">Atlas_Reinos_Libres</string>
+    <string name="app_name">Atlas de los Reinos Libres</string>
+    <!--  Textos del icono hamburguesa (accesibilidad)  -->
+    <string name="abrir_menu">Abrir menú</string>
+    <string name="cerrar_menu">Cerrar menú</string>
+    <string name="menu_cabecera">Atlas de los Reinos</string>
+    <string name="menu_reinos">Reinos Libres</string>
+    <string name="menu_mordor">Mapa de Mordor</string>
 </resources>
