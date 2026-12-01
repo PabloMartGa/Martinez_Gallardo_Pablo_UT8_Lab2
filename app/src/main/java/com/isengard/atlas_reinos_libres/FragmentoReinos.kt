@@ -27,7 +27,7 @@ class FragmentoReinos : Fragment() {
         val viewPager = view.findViewById<ViewPager2>(R.id.viewPagerReinos)
 
         // 1. Primero el adaptador. Le paso "this" (el Fragment), no la Activity
-        val adapter = ReinosPagerAdapter(this)
+        val adapter = AdaptadorReinos(this)
         viewPager.adapter = adapter
 
         // 2. Después se unen pestañas y páginas. Sin .attach() no funciona.
